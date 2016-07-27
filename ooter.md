@@ -1,2 +1,0 @@
-***
-orbs.io dev team
