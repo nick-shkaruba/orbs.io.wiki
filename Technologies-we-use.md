@@ -1,15 +1,25 @@
 **Backend**:
 * Java Spring
+  * Spring Model-View-Controller
+  * Spring Aspect oriented proramming
+  * DB frameworks
+  * Spring container, inversion of control pattern
 * Spock
-* Gradle
+  * Groovy
+  * Behaviour Driven Development
 * Fedora Linux
-* GlassFish server
-* Spring container
+* Tomcat application server 
+  * Why exactly application?
 
 **Frontend**:
-* Html
-* Css
-* Javascript
+* Html + Css + Javascript
 * Node.js
 * React.js
-* Webpack
+  * Class-style description of tags
+
+**Dev Tools**:
+* Git
+  * git flow
+* Gradle
+  * tasks
+  * plugins
