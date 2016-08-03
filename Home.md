@@ -21,9 +21,6 @@ Beans:
 * **Spell** - casted spell by mage(maybe no only by him?), stores coordinates, spell-type and caster(his mage)
 * **GameSessionProcessor** - Client sends to socket his: coordinates relative to his screen, key presses, mouse clicks. GameSessionProcessor processes them - from screen-relative to world-relative, then he updates the World. 
 
-Entities:
-* **User** - stores User match history, other statistic.
-
 ###Frontend: 
 :computer: 
 Client - browser - is just a input sender and output painter. All the server collaboration is implemented via sockets. That's it. Client has 3 static stages - **Login**, **Game** and **Die**
